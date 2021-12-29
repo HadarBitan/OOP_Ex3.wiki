@@ -31,8 +31,14 @@ This function finds the node that has the shortest distance to it's farthest nod
 ## Is Connected
 **`<def isConnected(self) -> bool:>`**
 
+This function checks if the graph is connect i.e checks if there is a path between every node to the all the other nodes
+(in this specific function we used the Dijkstra algorithm on every node, the running time came out really big and it takes a long time to run it,an more ideal idea is to use the DFS/BFS algorithms to check this but we didnt make it and the Dijkstra algorithm was an algorithm that worked on a small graph)
+
 ## TSP
 **`<def TSP(self, node_lst: List[int]) -> (List[int], float):>`**
+
+This function gets a list of cities and return a new one with the smallest pathcontaining all the cities in the original list. 
+
 
 
 
