@@ -24,5 +24,5 @@
 + The class that contains the whole algorithms that can be used on a graph.
      + **graph:** the graph that the algorithms being used on. 
 
-# Our UML
+## Our UML
 ***here***
